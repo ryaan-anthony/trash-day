@@ -1,0 +1,25 @@
+Trash Day sounds. Every sound was cut, pitched or mixed for this game.
+
+Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/), credit required:
+  garbage_truck.wav by Corsica_S           https://freesound.org/people/Corsica_S/sounds/18527/      work, hydu, hydd
+  Locomotive 1 Distant horn.wav by patchen https://freesound.org/people/patchen/sounds/17851/        horn3 (via OpenSFX, edited by Janis Lukss)
+  ship2_bergen.aif by Leon Milo            via OpenSFX, https://github.com/OpenTTD/OpenSFX, edited by Wuzzy   horn0, horn2
+  msfinmarken_Bergen.aif by Leon Milo      via OpenSFX, https://github.com/OpenTTD/OpenSFX, edited by Wuzzy   horn4
+  Lion Roar by qubodup                     via AltSFX, https://github.com/ALEX11BR/AltSFX             horn7
+  bull 6 (C).wav by confusion_music        https://freesound.org/people/confusion_music/sounds/103428/   horn7
+
+Public domain (CC0):
+  Diesel Truck Idling Front.wav by ibirdfilm     https://freesound.org/people/ibirdfilm/sounds/128160/       idle
+  Diesel-drive.wav by fastson                    https://freesound.org/people/fastson/sounds/243783/         drive
+  horn by UncleSigmund (via AltSFX, a CC BY 3.0 set)                                                         horn1
+  siren_short_low.wav by UncleSigmund            https://freesound.org/people/UncleSigmund/sounds/117122/    horn5
+  LBS_FX DOG Small Alert Bark001.wav by LittleBigSounds  https://freesound.org/people/LittleBigSounds/sounds/163459/  bark
+  cheering and clapping crowd 2 by AlaskaRobotics https://freesound.org/people/AlaskaRobotics/sounds/221567/ cheer
+  Open a can by edhutschek                       https://freesound.org/people/edhutschek/sounds/215635/      crash, crunch, pour
+  glass-shattering_02.ogg by C_Rogers            https://freesound.org/people/C_Rogers/sounds/203374/        crash, pour
+  Breaking a glass bottle by dasebr              https://freesound.org/people/dasebr/sounds/212698/          crash, pour
+  kast_extreem_kraken.mp3 by stijnjobse          https://freesound.org/people/stijnjobse/sounds/103401/      crunch
+  Impact Sounds and RPG Audio by Kenney          https://kenney.nl                                          clank, crash, crunch, pour, door, brake
+
+Most Freesound clips came through ESC-50 (https://github.com/karolpiczak/ESC-50).
+Made for this game with code: horn6 (police siren), the brake squeal and hiss, the hydraulic whine, the backup beeper.

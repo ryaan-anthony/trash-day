@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Trash Day</title>
+<meta name="claude:search" content="A playable trash truck game for young kids. Build a garbage truck in the garage from over a hundred parts, from tank tracks and flame paint to drills, shark teeth and air horns, then clean up a whole town: pick a street on the map, lift every bin, crush the load and tip it out at the dump outside town. Cleaned streets turn bright on the map. Found toys go on the garage shelf. Bright cartoon drawings, real truck recordings, touch controls, no reading needed; a garbage truck driving and customizing game.">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#ffcf1c;overflow:hidden;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+#play{position:fixed;inset:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#cv{width:100%;height:100%;display:block;touch-action:none}
+#safe{position:fixed;visibility:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#back{position:absolute;top:calc(12px + env(safe-area-inset-top));left:calc(12px + env(safe-area-inset-left));width:54px;height:54px;border-radius:50%;border:0;background:#fff;padding:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 0 #0003}
+#back:focus-visible{outline:4px solid #e8432e}
+[hidden]{display:none!important}
+#credits{position:fixed;inset:0;background:#2a1c4acc;display:grid;place-items:center;padding:20px;font:16px/1.45 system-ui,sans-serif;color:#2a1c4a}
+#credits div{background:#fff;border-radius:22px;padding:22px;max-width:440px;max-height:86vh;overflow:auto}
+#credits h2{margin:0 0 8px;font-size:20px}#credits p{margin:0 0 10px;overflow-wrap:anywhere}
+#credits button{font:inherit;font-weight:700;border:0;border-radius:14px;background:#ffcf1c;color:#2a1c4a;min-height:46px;padding:0 24px;cursor:pointer}
+</style></head><body>
+<div id="safe"></div>
+<div id="play"><canvas id="cv" aria-label="Trash truck game"></canvas>
+<button id="back" aria-label="Town map" hidden><svg width="32" height="32" viewBox="0 0 32 32"><path d="M3 7l8-3 10 4 8-3v20l-8 3-10-4-8 3z" fill="#7cce5c"/><path d="M11 4v20M21 8v20" stroke="#fff" stroke-width="2"/><path d="M6 20c5-8 9 2 12-5s5-3 8-5" fill="none" stroke="#2a1c4a" stroke-width="3" stroke-linecap="round"/><circle cx="25" cy="10" r="3.4" fill="#e8432e"/></svg></button></div>
+<div id="credits" hidden><div role="dialog" aria-label="Sound credits"><h2>Sound credits</h2>
+<p>All sounds were edited for this game.</p>
+<p>Under CC BY 3.0 (creativecommons.org/licenses/by/3.0): garbage truck by Corsica_S (freesound.org/s/18527), locomotive horn by patchen (freesound.org/s/17851) and ship horns by Leon Milo, both via OpenSFX (github.com/OpenTTD/OpenSFX), lion roar by qubodup via AltSFX (github.com/ALEX11BR/AltSFX), bull by confusion_music (freesound.org/s/103428).</p>
+<p>Public domain (CC0): diesel idle by ibirdfilm, diesel driving by fastson, truck horn and hand-cranked siren by UncleSigmund, dog by LittleBigSounds, cans by edhutschek, glass by C_Rogers and dasebr, creaks by stijnjobse, cheering by AlaskaRobotics, metal and impact sounds by Kenney.</p>
+<button id="shut">Close</button></div></div>
+<script src="js/basics.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/things.js"></script>
+<script src="js/truck.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/save.js"></script>
+<script src="js/town.js"></script>
+<script src="js/map.js"></script>
+<script src="js/street.js"></script>
+<script src="js/garage.js"></script>
+<script src="js/main.js"></script>
+</body></html>

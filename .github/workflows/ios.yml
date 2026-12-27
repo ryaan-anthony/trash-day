@@ -1,0 +1,25 @@
+name: iPhone
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 45
+    defaults: { run: { working-directory: ios } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for a real iPhone (unsigned)
+        run: xcodebuild -version && xcodebuild -project TrashDay.xcodeproj -scheme TrashDay -configuration Release -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: Play on a virtual iPhone
+        run: |
+          id=$(xcrun simctl list devices available | grep -E "iPhone 1[5-7]" | head -1 | grep -oE '[0-9A-F-]{36}'); echo "simulator $id"
+          xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b >/dev/null
+          xcodebuild -project TrashDay.xcodeproj -scheme TrashDay -destination "id=$id" -derivedDataPath build -quiet test
+      - name: Check the pictures
+        run: python3 -m venv /tmp/v && /tmp/v/bin/pip -q install pillow && /tmp/v/bin/python ../tools/check_shots.py /tmp/trash-shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: iphone-screenshots, path: /tmp/trash-shots, if-no-files-found: ignore }

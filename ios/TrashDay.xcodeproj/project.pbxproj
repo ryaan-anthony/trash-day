@@ -1,0 +1,46 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		7A54DA1E000000000000000E = {isa = PBXBuildFile; fileRef = 7A54DA1E0000000000000006; };
+		7A54DA1E000000000000000F = {isa = PBXBuildFile; fileRef = 7A54DA1E0000000000000007; };
+		7A54DA1E0000000000000010 = {isa = PBXBuildFile; fileRef = 7A54DA1E0000000000000008; };
+		7A54DA1E0000000000000011 = {isa = PBXBuildFile; fileRef = 7A54DA1E0000000000000009; };
+		7A54DA1E0000000000000012 = {isa = PBXBuildFile; fileRef = 7A54DA1E000000000000000A; };
+		7A54DA1E0000000000000006 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		7A54DA1E0000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayTests.swift; sourceTree = "<group>"; };
+		7A54DA1E0000000000000008 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7A54DA1E0000000000000009 = {isa = PBXFileReference; lastKnownFileType = folder; path = ../game; name = game; sourceTree = "<group>"; };
+		7A54DA1E000000000000000A = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7A54DA1E000000000000000B = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7A54DA1E000000000000000C = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrashDay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A54DA1E000000000000000D = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TrashDayUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A54DA1E0000000000000002 = {isa = PBXGroup; children = (7A54DA1E0000000000000003, 7A54DA1E0000000000000009, 7A54DA1E0000000000000004, 7A54DA1E0000000000000005);  sourceTree = "<group>"; };
+		7A54DA1E0000000000000003 = {isa = PBXGroup; children = (7A54DA1E0000000000000006, 7A54DA1E0000000000000008, 7A54DA1E000000000000000B, 7A54DA1E000000000000000A); path = TrashDay; sourceTree = "<group>"; };
+		7A54DA1E0000000000000004 = {isa = PBXGroup; children = (7A54DA1E0000000000000007); path = TrashDayUITests; sourceTree = "<group>"; };
+		7A54DA1E0000000000000005 = {isa = PBXGroup; children = (7A54DA1E000000000000000C, 7A54DA1E000000000000000D); name = Products; sourceTree = "<group>"; };
+		7A54DA1E0000000000000013 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (7A54DA1E000000000000000E); runOnlyForDeploymentPostprocessing = 0; };
+		7A54DA1E0000000000000015 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		7A54DA1E0000000000000014 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (7A54DA1E0000000000000010, 7A54DA1E0000000000000011, 7A54DA1E0000000000000012); runOnlyForDeploymentPostprocessing = 0; };
+		7A54DA1E0000000000000016 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (7A54DA1E000000000000000F); runOnlyForDeploymentPostprocessing = 0; };
+		7A54DA1E0000000000000017 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		7A54DA1E0000000000000018 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		7A54DA1E0000000000000024 = {isa = PBXContainerItemProxy; containerPortal = 7A54DA1E0000000000000001; proxyType = 1; remoteGlobalIDString = 7A54DA1E0000000000000019; remoteInfo = TrashDay; };
+		7A54DA1E0000000000000025 = {isa = PBXTargetDependency; target = 7A54DA1E0000000000000019; targetProxy = 7A54DA1E0000000000000024; };
+		7A54DA1E0000000000000019 = {isa = PBXNativeTarget; buildConfigurationList = 7A54DA1E000000000000001C; buildPhases = (7A54DA1E0000000000000013, 7A54DA1E0000000000000015, 7A54DA1E0000000000000014); buildRules = (); dependencies = (); name = TrashDay; productName = TrashDay; productReference = 7A54DA1E000000000000000C; productType = "com.apple.product-type.application"; };
+		7A54DA1E000000000000001A = {isa = PBXNativeTarget; buildConfigurationList = 7A54DA1E000000000000001D; buildPhases = (7A54DA1E0000000000000016, 7A54DA1E0000000000000017, 7A54DA1E0000000000000018); buildRules = (); dependencies = (7A54DA1E0000000000000025); name = TrashDayUITests; productName = TrashDayUITests; productReference = 7A54DA1E000000000000000D; productType = "com.apple.product-type.bundle.ui-testing"; };
+		7A54DA1E0000000000000001 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = { 7A54DA1E000000000000001A = {TestTargetID = 7A54DA1E0000000000000019; }; }; }; buildConfigurationList = 7A54DA1E000000000000001B; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 7A54DA1E0000000000000002; productRefGroup = 7A54DA1E0000000000000005; projectDirPath = ""; projectRoot = ""; targets = (7A54DA1E0000000000000019, 7A54DA1E000000000000001A); };
+		7A54DA1E000000000000001E = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; ENABLE_USER_SCRIPT_SANDBOXING = YES; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; GCC_OPTIMIZATION_LEVEL = 0; ENABLE_TESTABILITY = YES; }; name = Debug; };
+		7A54DA1E000000000000001F = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; ENABLE_USER_SCRIPT_SANDBOXING = YES; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		7A54DA1E0000000000000020 = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = TrashDay/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "Trash Day"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games"; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); PRODUCT_BUNDLE_IDENTIFIER = com.trashday.game; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Debug; };
+		7A54DA1E0000000000000021 = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = TrashDay/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "Trash Day"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games"; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); PRODUCT_BUNDLE_IDENTIFIER = com.trashday.game; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Release; };
+		7A54DA1E0000000000000022 = {isa = XCBuildConfiguration; buildSettings = { GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.trashday.game.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; TEST_TARGET_NAME = TrashDay; }; name = Debug; };
+		7A54DA1E0000000000000023 = {isa = XCBuildConfiguration; buildSettings = { GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.trashday.game.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; TEST_TARGET_NAME = TrashDay; }; name = Release; };
+		7A54DA1E000000000000001B = {isa = XCConfigurationList; buildConfigurations = (7A54DA1E000000000000001E, 7A54DA1E000000000000001F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		7A54DA1E000000000000001C = {isa = XCConfigurationList; buildConfigurations = (7A54DA1E0000000000000020, 7A54DA1E0000000000000021); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		7A54DA1E000000000000001D = {isa = XCConfigurationList; buildConfigurations = (7A54DA1E0000000000000022, 7A54DA1E0000000000000023); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 7A54DA1E0000000000000001;
+}
